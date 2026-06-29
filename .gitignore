@@ -1,0 +1,13 @@
+.env
+.env.*
+.DS_Store
+.codex/
+.playwright-cli/
+data/
+*.sqlite
+*.sqlite-*
+traces/
+reports/
+node_modules/
+dist/
+coverage/
